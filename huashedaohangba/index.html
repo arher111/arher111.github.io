@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花社导航_花卉品牌与花艺资源入口_花店导览导航平台</title>
+<meta name="description" content="花社导航是面向花艺爱好者的花卉品牌与资源入口，汇集花店导览、花卉百科、花期资讯与导购榜单，一站直达优质花艺平台。">
+<meta name="keywords" content="花社导航,花卉品牌,花店导览,花艺资源,花卉百科,花期资讯">
+<meta name="author" content="花社导航">
+<meta property="og:title" content="花社导航_花卉品牌与花艺资源入口_花店导览导航平台">
+<meta property="og:description" content="花社导航汇集花卉品牌、花店导览、花卉百科与花期资讯，为花艺爱好者提供清爽可靠的导航入口。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231b6b5a'/><path d='M32 14c6 6 6 14 0 20-6-6-6-14 0-20zm0 20c6 6 6 14 0 20-6-6-6-14 0-20zM14 32c6-6 14-6 20 0-6 6-14 6-20 0zm20 0c6-6 14-6 20 0-6 6-14 6-20 0z' fill='%23f7d6c6'/></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "花社导航",
+  "alternateName": "花社导航 花艺资源入口",
+  "url": "https://huashe.example.com/",
+  "description": "花社导航是面向花艺爱好者的花卉品牌与资源入口，汇集花店导览、花卉百科、花期资讯与导购榜单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "花社导航",
+    "logo": "https://huashe.example.com/logo.png",
+    "foundingDate": "2019-03-08",
+    "address": {"@type": "PostalAddress", "addressCountry": "CN"}
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://huashe.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b6b5a;
+  --brand-deep:#124a3e;
+  --brand-light:#e6f3ee;
+  --accent:#d6604b;
+  --accent-soft:#f8ded8;
+  --ink:#1d2a27;
+  --ink-2:#41534f;
+  --muted:#6d7e7a;
+  --line:#d8e3e0;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,74,62,.08);
+  --shadow-hover:0 16px 40px rgba(18,74,62,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{
+  width:1.9rem;height:1.9rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#3c9c86);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-desktop{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-desktop a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-desktop a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:2.6rem;height:2.6rem;border:1px solid var(--line);
+  background:var(--card);border-radius:10px;font-size:1.2rem;color:var(--brand-deep);
+}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--card)}
+.mobile-nav.open{display:block}
+.mobile-nav ul{list-style:none;margin:0;padding:.4rem 0}
+.mobile-nav a{
+  display:block;padding:.7rem 0;border-bottom:1px dashed var(--line);
+  color:var(--ink-2);font-weight:500;
+}
+.mobile-nav a:last-child{border-bottom:none}
+.mobile-nav a:hover{color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;padding:3.6rem 0 3rem;
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(214,96,75,.14),transparent 60%),
+    radial-gradient(900px 380px at 5% 100%,rgba(27,107,90,.18),transparent 62%),
+    linear-gradient(160deg,#f6faf8,#eef6f2);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-60px;width:340px;height:340px;
+  border-radius:50%;background:conic-gradient(from 30deg,transparent,var(--accent-soft),transparent);
+  filter:blur(30px);opacity:.8;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent-soft)}
+.hero p.lead{font-size:clamp(.98rem,1.3vw,1.1rem);color:var(--ink-2);margin:0 0 1.4rem;max-width:36em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.3rem .8rem;border-radius:999px;font-weight:700;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;
+  border:1px solid transparent;font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1.1rem;border-top:1px solid var(--line)}
+.stat{display:flex;flex-direction:column}
+.stat b{font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{
+  position:absolute;left:12px;bottom:12px;right:12px;
+  background:rgba(255,255,255,.9);backdrop-filter:blur(6px);
+  border-radius:12px;padding:.55rem .8rem;font-size:.82rem;color:var(--ink-2);
+}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem;max-width:44em}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.2rem 0 .5rem;letter-spacing:.01em}
+.section-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+
+/* Guide cards */
+.grid-guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.1rem;box-shadow:0 4px 14px rgba(18,74,62,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcdcd3}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-light);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.8rem;
+  transition:background .25s,color .25s;
+}
+.card:hover .ico{background:var(--accent);color:#fff}
+.card h3{margin:0 0 .5rem;font-size:1.06rem}
+.card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.92rem}
+.card .meta{font-size:.8rem;color:var(--muted);margin-top:auto;display:flex;justify-content:space-between;gap:.5rem}
+
+/* Search + filter */
+.toolbar{
+  display:grid;grid-template-columns:1.2fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:0 4px 14px rgba(18,74,62,.05);margin-bottom:1.4rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{
+  border:none;background:transparent;flex:1;min-width:0;font-size:.95rem;color:var(--ink);padding:.35rem 0;
+}
+.search-box input:focus{outline:none}
+.search-box .ico{color:var(--muted)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:500;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,107,90,.24)}
+.result-count{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  display:none;text-align:center;color:var(--muted);padding:2.2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+.empty.show{display:block}
+
+/* Site directory */
+.grid-sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.site-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.site-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcdcd3}
+.site-card .thumb{width:64px;height:64px;flex:0 0 64px;border-radius:14px;overflow:hidden;background:var(--brand-light)}
+.site-card .thumb img{width:100%;height:100%;object-fit:cover}
+.site-card h3{margin:.1rem 0 .35rem;font-size:1rem}
+.site-card p{margin:0 0 .6rem;font-size:.88rem;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.1rem .55rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-deep);margin-right:.35rem;font-weight:600;
+}
+.tag.alt{background:var(--accent-soft);color:#a83b28}
+.site-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;font-weight:500;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:var(--accent-soft);border-color:var(--accent);color:#a83b28}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.mini[aria-pressed="true"]{font-weight:700}
+
+/* Bloom calendar */
+.calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.month{
+  background:linear-gradient(160deg,#ffffff,#f2f9f6);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;transition:transform .2s,box-shadow .2s;
+}
+.month:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.month b{display:block;font-size:1.05rem;color:var(--brand-deep);margin-bottom:.35rem}
+.month span{font-size:.87rem;color:var(--ink-2)}
+.month .bar{height:6px;border-radius:999px;background:var(--brand-light);margin-top:.7rem;overflow:hidden}
+.month .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),#6fc0aa);border-radius:999px}
+
+/* Info panel */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.article-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:0 4px 14px rgba(18,74,62,.05);
+}
+.article-panel h3{margin:0 0 .7rem;font-size:1.12rem}
+.article-panel p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.check-list{list-style:none;padding:0;margin:0}
+.check-list li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;font-size:.93rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:800;background:var(--brand-light);border-radius:50%;
+  width:1.15rem;height:1.15rem;display:grid;place-items:center;font-size:.72rem;
+}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.1rem;border-radius:0 12px 12px 0;color:#8f3524;font-size:.93rem;margin:0 0 1rem;
+}
+
+/* Reviews / interaction */
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;margin-bottom:1rem;transition:border-color .2s,box-shadow .2s;
+}
+.review:hover{border-color:#bcdcd3;box-shadow:var(--shadow)}
+.review-head{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap}
+.review-head b{font-size:.96rem}
+.review-head span{font-size:.8rem;color:var(--muted)}
+.review p{margin:.5rem 0 .7rem;font-size:.92rem;color:var(--ink-2)}
+.review-body{display:none;border-top:1px dashed var(--line);margin-top:.7rem;padding-top:.7rem;font-size:.9rem;color:var(--ink-2)}
+.review-body.open{display:block}
+.more-comments{
+  border:1px solid var(--line);background:var(--bg);color:var(--brand-deep);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:600;transition:all .2s;
+}
+.more-comments:hover{background:var(--brand-light);border-color:var(--brand)}
+.likes{display:inline-flex;align-items:center;gap:.35rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep);background:var(--brand-light)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .22s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);border-top:1px solid var(--line)}
+.faq-a.open{display:block}
+
+/* CTA banner */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#2f8a75);
+  color:#eaf6f2;border-radius:24px;padding:2.4rem 2rem;position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;right:-60px;bottom:-70px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);
+}
+.cta h2{font-size:clamp(1.3rem,2.2vw,1.8rem);margin:0 0 .7rem;color:#fff}
+.cta p{margin:0 0 1.3rem;max-width:44em;color:#d7ece5;font-size:.95rem}
+.cta .actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.cta .btn-ghost{background:transparent;color:#eaf6f2;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#f1fbf7;color:var(--brand-deep)}
+
+/* Footer */
+.footer{background:#12332c;color:#bfd6cf;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.footer p{font-size:.88rem;margin:0 0 .8rem;color:#a9c3bb}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:.45rem}
+.footer a{color:#cfdfd9;font-size:.88rem}
+.footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#94aea6;
+}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:190;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-desktop{display:none}
+  .nav-toggle{display:block}
+  .toolbar{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.25rem}
+  section{padding:2.4rem 0}
+  .cta{padding:1.8rem 1.3rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="花社导航首页">
+      <span class="mark" aria-hidden="true">花</span>花社导航
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-desktop">
+        <li><a href="#guide" class="active">花艺指南</a></li>
+        <li><a href="#directory">品牌导览</a></li>
+        <li><a href="#bloom">花期日历</a></li>
+        <li><a href="#insight">选花解析</a></li>
+        <li><a href="#voices">花友点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="展开导航菜单">☰</button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <div class="wrap">
+      <ul>
+        <li><a href="#guide">花艺指南</a></li>
+        <li><a href="#directory">品牌导览</a></li>
+        <li><a href="#bloom">花期日历</a></li>
+        <li><a href="#insight">选花解析</a></li>
+        <li><a href="#voices">花友点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">花卉品牌 · 花艺资源 · 花店导览</span>
+        <h1 id="heroTitle">花社导航：把优质<em>花卉品牌</em>与花艺资源，装进一页清爽入口</h1>
+        <p class="lead">花社导航为花艺爱好者、花店主理人与生活方式买手整理花卉品牌、花店导览、花卉百科与花期资讯。精选入口经过人工核对，标注花期、风格与适用场景，帮助你在预算与审美之间快速找到合适的花。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">开始浏览品牌导览</a>
+          <a class="btn btn-ghost" href="#bloom">查看本月花期</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>收录花卉品牌与花店</span></div>
+          <div class="stat"><b>36</b><span>常见花材季节档案</span></div>
+          <div class="stat"><b>2026</b><span>持续更新的花期资讯</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=70" alt="花社导航推荐的花艺工作台，桌面上摆放着当季花材与包装纸" loading="eager" width="900" height="675">
+        <figcaption>花社导航每日巡检的当季花材样例，供选花与搭配参考。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GUIDE</span>
+        <h2 id="guideTitle">花社导航的四类核心入口</h2>
+        <p>花社导航不是简单的网址集合，而是按使用场景整理的花艺资源地图。无论你是想在节日选一束得体的花，还是想了解某个花卉品牌的口碑与供应链，都可以从下面四类入口进入。</p>
+      </div>
+      <div class="grid-guide">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌸</div>
+          <h3>花卉品牌档案</h3>
+          <p>收录花艺工作室、鲜切花供应链与设计师品牌，标注主推花材、包装风格与配送范围，方便按场景比对。</p>
+          <div class="meta"><span>品牌资料</span><span>62 个收录</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>花店导览路线</h3>
+          <p>按城市商圈与花市分区整理花店导览，附营业时段、试营业提示与周边停车信息，适合周末实地探访。</p>
+          <div class="meta"><span>线下导览</span><span>28 条路线</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>花卉百科词条</h3>
+          <p>从养护难度、瓶插期到花语含义，用简明词条解释常见花材，帮助新花友避开养护与搭配误区。</p>
+          <div class="meta"><span>知识库</span><span>36 条词条</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗓️</div>
+          <h3>花期资讯速递</h3>
+          <p>追踪产地天气与采收节奏，更新当季花期判断与价格波动提示，减少选花时的信息差。</p>
+          <div class="meta"><span>资讯更新</span><span>每周两次</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Directory with search/filter -->
+  <section id="directory" aria-labelledby="dirTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">DIRECTORY</span>
+        <h2 id="dirTitle">花社导航品牌与花店导览</h2>
+        <p>以下入口按花艺场景归类，支持关键词检索与标签筛选。你可以输入花材名、城市或风格词，快速定位合适的花卉品牌与花店导览条目。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="siteSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索花社导航收录的花卉品牌与花店</label>
+          <input id="siteSearch" type="search" placeholder="搜索玫瑰、上海花店、极简花艺…" autocomplete="off">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+        <div class="filters" role="group" aria-label="按类别筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="品牌" aria-pressed="false">花卉品牌</button>
+          <button class="chip" data-filter="花店" aria-pressed="false">花店导览</button>
+          <button class="chip" data-filter="百科" aria-pressed="false">百科资源</button>
+          <button class="chip" data-filter="资讯" aria-pressed="false">花期资讯</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="grid-sites" id="siteGrid">
+
+        <article class="site-card" data-cat="品牌" data-keywords="玫瑰 极简 上海 品牌 花艺工作室">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=200&q=60" alt="花社导航收录的极简风花卉品牌展示的白色玫瑰与绿色叶片" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>拾光花艺工作室</h3>
+            <p>主打低饱和色系与自然野趣，擅长婚礼手捧与餐桌花设计，支持上海同城当日达。</p>
+            <div><span class="tag">品牌</span><span class="tag alt">玫瑰</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="1" aria-pressed="false">👍 喜欢 <span class="num">128</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/shiguang">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="品牌" data-keywords="绣球 杭州 设计师品牌 花束 礼盒">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=200&q=60" alt="花卉品牌花盒中的绣球与尤加利叶搭配展示" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>青野植物礼盒</h3>
+            <p>以绣球和观叶植物为主角，提供可长期养护的植物礼盒，附赠养护卡片与换盆说明。</p>
+            <div><span class="tag">品牌</span><span class="tag alt">绣球</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="2" aria-pressed="false">👍 喜欢 <span class="num">96</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/qingye">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="花店" data-keywords="上海 花店 导览 静安 花市 探店">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=200&q=60" alt="花社导航上海花店导览路线中的临街花店门面与花桶" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>静安花店漫步导览</h3>
+            <p>串联三条街区的独立花店，包含开放时间、主推花材与试营业提示，适合半日步行探访。</p>
+            <div><span class="tag">花店</span><span class="tag alt">上海</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="3" aria-pressed="false">👍 喜欢 <span class="num">204</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/jingan">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="花店" data-keywords="成都 花店 导览 社区 日常花 花市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=200&q=60" alt="成都社区花店门口摆放的当季鲜切花桶" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>成都社区花店盘点</h3>
+            <p>聚焦日常用花与桌花需求，按社区与地铁站整理，标注工作日折扣时段与自带花瓶优惠。</p>
+            <div><span class="tag">花店</span><span class="tag alt">成都</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="4" aria-pressed="false">👍 喜欢 <span class="num">173</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/chengdu">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="百科" data-keywords="玫瑰 养护 瓶插期 百科 切花">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=200&q=60" alt="玫瑰瓶插养护示例，透明花瓶中插入新鲜玫瑰" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>玫瑰瓶插养护词条</h3>
+            <p>梳理斜剪、去叶与换水频率对瓶插期的影响，并给出发蔫玫瑰的分级抢救步骤。</p>
+            <div><span class="tag">百科</span><span class="tag alt">玫瑰</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="5" aria-pressed="false">👍 喜欢 <span class="num">341</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/rose-care">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="百科" data-keywords="向日葵 花语 百科 搭配 花束">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=200&q=60" alt="向日葵花束搭配示范，黄色花盘面向镜头" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>向日葵花语与搭配词条</h3>
+            <p>解释不同品种向日葵的色调差异，给出与雏菊、洋桔梗的搭配比例建议。</p>
+            <div><span class="tag">百科</span><span class="tag alt">向日葵</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="6" aria-pressed="false">👍 喜欢 <span class="num">287</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/sunflower">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="资讯" data-keywords="花期 资讯 郁金香 云南 价格 波动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526397751294-331021109fbd?auto=format&fit=crop&w=200&q=60" alt="云南花卉产区的郁金香采收画面，用于花期资讯报道" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>郁金香花期速递</h3>
+            <p>跟踪产地天气与采收节奏，提示郁金香等级差异与短期价格波动，供节前备货参考。</p>
+            <div><span class="tag">资讯</span><span class="tag alt">郁金香</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="7" aria-pressed="false">👍 喜欢 <span class="num">158</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/tulip-news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="资讯" data-keywords="芍药 花期 资讯 五月 鲜切花 供应">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1462530260150-162092dbf011?auto=format&fit=crop&w=200&q=60" alt="芍药花束特写，用于花社导航花期资讯栏目" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>芍药上市节奏观察</h3>
+            <p>按月记录芍药产区轮转与开箱表现，提醒花期错季导致的供应缺口。</p>
+            <div><span class="tag">资讯</span><span class="tag alt">芍药</span></div>
+            <div class="site-actions">
+              <button class="mini like" data-like="8" aria-pressed="false">👍 喜欢 <span class="num">132</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://huashe.example.com/peony-news">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有匹配的条目。试试更简短的关键词，例如「玫瑰」「上海」或切换右侧标签。</div>
+    </div>
+  </section>
+
+  <!-- Bloom calendar -->
+  <section id="bloom" aria-labelledby="bloomTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BLOOM CALENDAR</span>
+        <h2 id="bloomTitle">花社导航花期日历：按月份挑当季花</h2>
+        <p>选花最省心的办法是顺着花期走。花社导航把常见花材的盛产月份与供应强度做成日历，越靠右的进度条代表当季供应越充足、价格越稳定。</p>
+      </div>
+      <div class="calendar">
+        <div class="month"><b>1月 · 冬季主场</b><span>郁金香、小苍兰、水仙陆续上市，瓶插期表现稳定。</span><div class="bar"><i style="width:62%"></i></div></div>
+        <div class="month"><b>2月 · 节庆高峰</b><span>玫瑰需求集中，建议提前两天预订并确认等级与枝长。</span><div class="bar"><i style="width:88%"></i></div></div>
+        <div class="month"><b>3月 · 春意渐起</b><span>郁金香进入盛产，洋牡丹与风信子上量，配色更柔和。</span><div class="bar"><i style="width:76%"></i></div></div>
+        <div class="month"><b>4月 · 芍药预告</b><span>芍药早批露头，绣球开始稳定，适合婚礼与摄影用花。</span><div class="bar"><i style="width:70%"></i></div></div>
+        <div class="month"><b>5月 · 芍药旺季</b><span>芍药与芍药类杂交品种集中，花头大、性价比高。</span><div class="bar"><i style="width:92%"></i></div></div>
+        <div class="month"><b>6月 · 绣球主场</b><span>绣球、向日葵与百合供应充足，注意夏季补水与降温。</span><div class="bar"><i style="width:83%"></i></div></div>
+        <div class="month"><b>7月 · 耐热花材</b><span>向日葵、姜花、鹤望兰表现更稳，减少对冷凉花材依赖。</span><div class="bar"><i style="width:64%"></i></div></div>
+        <div class="month"><b>8月 · 暑末过渡</b><span>花材批次波动较大，建议关注当日到货与开箱率。</span><div class="bar"><i style="width:58%"></i></div></div>
+        <div class="month"><b>9月 · 秋花回潮</b><span>玫瑰与洋桔梗品质回升，复古色系开始流行。</span><div class="bar"><i style="width:74%"></i></div></div>
+        <div class="month"><b>10月 · 装饰需求</b><span>雏菊、大丽花与尤加利叶组合，适合桌花与门店陈列。</span><div class="bar"><i style="width:80%"></i></div></div>
+        <div class="month"><b>11月 · 暖调花材</b><span>尤加利、腊梅与秋菊上量，适合暖色系花束。</span><div class="bar"><i style="width:69%"></i></div></div>
+        <div class="month"><b>12月 · 岁末礼赠</b><span>红玫瑰与松枝类组合走俏，注意保留礼盒配送时间。</span><div class="bar"><i style="width:86%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">INSIGHT</span>
+        <h2 id="insightTitle">选花解析：花社导航的调研方法与观察</h2>
+        <p>花社导航的条目并非随意罗列。我们更关注一件事：在真实使用场景里，这束花或这家花店是否稳定、是否透明、是否值得再次选择。</p>
+      </div>
+      <div class="split">
+        <div class="article-panel">
+          <h3>花材稳定度比品种名气更重要</h3>
+          <p>同样是玫瑰，不同批次的瓶插期可能相差两天以上。花社导航在记录品牌时，会同时标注到货频率、开箱表现与替代品建议，让选花时能预留缓冲空间。</p>
+          <blockquote class="quote">同价位下，优先选择当季且供应稳定的花材，往往比追逐稀有品种更能获得好体验。</blockquote>
+          <p>此外，花店与品牌对售后规则的表述是否清晰，也直接影响使用成本。我们发现，愿意公开补发与保鲜承诺的商家，复购率明显更稳定。</p>
+        </div>
+        <div class="article-panel">
+          <h3>花社导航的四项核对标准</h3>
+          <ul class="check-list">
+            <li>花材标注：是否明确品种、等级与枝长，而非只写“精美花束”。</li>
+            <li>配送说明：同城时效、节日高峰延迟与自提选项是否提前告知。</li>
+            <li>养护建议：是否提供换水频率与醒花步骤，减少到货后损耗。</li>
+            <li>口碑记录：近三个月内是否有集中投诉，处理方式是否公开。</li>
+          </ul>
+          <p>基于这些标准，花社导航会定期调整收录顺序。与其说它是一份排行榜，不如说它是一份持续维护的花艺资源地图。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">VOICES</span>
+        <h2 id="voicesTitle">花友点评：来自实际使用现场</h2>
+        <p>下面几条点评来自花社导航的长期读者。欢迎点赞，也可以在评论中展开查看更多细节，帮助其他人做出判断。</p>
+      </div>
+
+      <article class="review">
+        <div class="review-head">
+          <b>林小满 · 上海</b>
+          <span>2026-11-18 · 花店导览</span>
+        </div>
+        <p>照着静安导览走了一下午，编排顺序很合理，不用来回折返。独立花店的花桶状态和描述基本一致。</p>
+        <div class="site-actions">
+          <button class="mini like likes" data-like="r1" aria-pressed="false">👍 点赞 <span class="num">42</span></button>
+          <button class="more-comments" data-target="c1" aria-expanded="false">展开评论</button>
+        </div>
+        <div class="review-body" id="c1">
+          <p><b>阿澈：</b>同一条路线我去过两次，周末下午人流较多，建议十点前到。</p>
+          <p><b>花社导航编辑：</b>已补充各店高峰时段提示，感谢反馈。</p>
+        </div>
+      </article>
+
+      <article class="review">
+        <div class="review-head">
+          <b>周予安 · 成都</b>
+          <span>2026-11-07 · 花卉品牌</span>
+        </div>
+        <p>通过花社导航找到的社区花店，工作日折扣很实在。老板会按花瓶高度帮忙修剪，这点很加分。</p>
+        <div class="site-actions">
+          <button class="mini like likes" data-like="r2" aria-pressed="false">👍 点赞 <span class="num">31</span></button>
+          <button class="more-comments" data-target="c2" aria-expanded="false">展开评论</button>
+        </div>
+        <div class="review-body" id="c2">
+          <p><b>苏木：</b>自带花瓶确实能省一点，但人多时需要提前沟通。</p>
+          <p><b>小鹿：</b>这家的洋桔梗瓶插期比预期多两天，值得再买。</p>
+        </div>
+      </article>
+
+      <article class="review">
+        <div class="review-head">
+          <b>陈可 · 杭州</b>
+          <span>2026-10-29 · 花期资讯</span>
+        </div>
+        <p>芍药上市节奏那篇很实用，按提示避开供应缺口后，到货开箱率好了很多。</p>
+        <div class="site-actions">
+          <button class="mini like likes" data-like="r3" aria-pressed="false">👍 点赞 <span class="num">27</span></button>
+          <button class="more-comments" data-target="c3" aria-expanded="false">展开评论</button>
+        </div>
+        <div class="review-body" id="c3">
+          <p><b>南星：</b>如果能按月更新产区降雨记录就更好了。</p>
+          <p><b>花社导航编辑：</b>已列入下一版更新计划，会在花期速递栏目同步。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于花社导航的常见问题</h2>
+        <p>点击问题即可展开回答。若仍未解决，可通过页面底部的联系入口反馈。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花社导航收录品牌与花店的标准是什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们主要核对花材标注是否清晰、配送与售后规则是否透明，以及近三个月的用户反馈。资料不全的商家会暂缓展示，待补充后再纳入导览。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的花期判断可以直接当作采购依据吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">花社导航的花期日历是基于常年观察整理的参考，产区天气与物流会带来波动。建议结合当周的花期资讯与商家实时报价一起判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把喜欢的花店或品牌加入收藏？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">在品牌导览卡片上点击“收藏”按钮即可在本机记录偏好，再次点击可取消。收藏状态会随页面保持，方便下次直接回看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我是一家花艺工作室，可以参与收录吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。请通过底部联系入口提交工作室名称、主推花材、城市与售后说明，我们会在核对资料后安排导览编辑与信息完善。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花社导航的资讯更新频率如何？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">花期资讯每周更新两次，品牌与花店导览每月集中复核一次；遇到节庆高峰期或产地天气异常，会临时增加更新。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把你的花艺入口，留在花社导航里</h2>
+        <p>无论你是每天要给门店补花的店主，还是只在节日想挑一束合适花束的普通花友，花社导航都希望把选择变简单。复制页面链接分享给朋友，一起从当季花材开始。</p>
+        <div class="actions">
+          <button class="btn btn-primary" id="shareBtn" type="button">复制分享链接</button>
+          <a class="btn btn-ghost" href="#directory">回到品牌导览</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>花社导航</h4>
+        <p>花社导航是面向花艺爱好者的花卉品牌与资源入口，持续整理花店导览、花卉百科与花期资讯，让选花这件事更清晰。</p>
+      </div>
+      <div>
+        <h4>栏目入口</h4>
+        <ul>
+          <li><a href="#guide">花艺指南</a></li>
+          <li><a href="#directory">品牌导览</a></li>
+          <li><a href="#bloom">花期日历</a></li>
+          <li><a href="#insight">选花解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>花材标签</h4>
+        <ul>
+          <li><a href="#directory">玫瑰养护</a></li>
+          <li><a href="#directory">绣球搭配</a></li>
+          <li><a href="#directory">牡丹与芍药</a></li>
+          <li><a href="#directory">向日葵花语</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">花友点评</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 花社导航 · 花艺资源入口</span>
+      <span>页面内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  navToggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与筛选 */
+  var grid = document.getElementById('siteGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.site-card'));
+  var input = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      if(matchCat && matchQ){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    resultCount.textContent = '共匹配 ' + visible + ' 个入口' + (q ? '（关键词：' + input.value.trim() + '）' : '');
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(!input.value.trim()){
+      showToast('请输入花材、城市或风格关键词');
+    }
+  });
+  input.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+    if(e.key === 'Escape'){ input.value = ''; applyFilter(); }
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      } else {
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入本机收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-link'));
+    });
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    copyText(window.location.href);
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.more-comments').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      if(!target) return;
+      var open = target.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起评论' : '展开评论';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-desktop a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>

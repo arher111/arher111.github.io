@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>李秋霞经典专辑_李秋霞音乐作品_经典歌曲回顾</title>
+<meta name="description" content="李秋霞经典专辑专题页，汇聚李秋霞历年代表专辑与经典歌曲，回顾她的嗓音风格、作品脉络与歌迷珍藏记忆，附专辑年表与常见问答。">
+<meta name="keywords" content="李秋霞经典专辑,李秋霞,经典专辑,李秋霞歌曲,怀旧金曲">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="李秋霞经典专辑_李秋霞音乐作品_经典歌曲回顾">
+<meta property="og:description" content="梳理李秋霞历年经典专辑与代表歌曲，记录她的声音风格与时代印记。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/liqiuxia-albums">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2d5a8a;
+  --accent:#c9822f;
+  --accent-2:#e3ae5e;
+  --ink:#18212c;
+  --ink-2:#40505f;
+  --line:#d8e0e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,33,44,.08);
+  --shadow-lg:0 14px 40px rgba(24,33,44,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo-dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(201,130,47,.18)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .72rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8eff7;color:var(--brand);text-decoration:none}
+.menu-btn{
+  display:none;margin-left:auto;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;padding:0 10px;
+}
+.menu-btn span{height:2px;background:var(--brand);border-radius:2px;transition:transform .25s,opacity .25s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#16293f 0%,#24466e 52%,#2f5b8a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(227,174,94,.32),transparent 55%),
+             radial-gradient(circle at 8% 88%,rgba(120,170,220,.28),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.8rem}
+.hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#dbe7f3;margin:0 0 1.5rem;font-size:1.02rem;max-width:34em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tag{font-size:.8rem;padding:.28rem .72rem;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);color:#eaf2fa}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#20160a;box-shadow:0 8px 20px rgba(201,130,47,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(201,130,47,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:#fff;color:var(--brand);text-decoration:none}
+.hero-visual{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hero-visual img{border-radius:12px;box-shadow:var(--shadow-lg);width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .35s}
+.hero-visual a:hover img{transform:translateY(-4px) scale(1.02)}
+.hero-visual .tall{grid-row:span 2}
+.hero-visual .tall img{aspect-ratio:3/6}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand);font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--ink);font-weight:700}
+.lead{color:var(--ink-2);margin:0}
+.bg-white{background:var(--card)}
+.bg-tint{background:linear-gradient(180deg,#eef4fa,#f7fafc)}
+
+/* intro grid */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.stat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.stat-num{font-size:1.9rem;font-weight:800;color:var(--brand);line-height:1.1}
+.stat-label{font-size:.9rem;color:var(--ink-2)}
+.paragraph-block{color:var(--ink-2);max-width:60em}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  min-width:min(240px,60vw);font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fff}
+
+/* album cards */
+.album-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.25rem}
+.album-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .26s cubic-bezier(.2,.7,.3,1),box-shadow .26s;
+}
+.album-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.album-card.is-hidden{display:none}
+.album-thumb{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e6edf4}
+.album-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.album-card:hover .album-thumb img{transform:scale(1.06)}
+.album-year{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(24,33,44,.78);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.album-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.album-body h3{margin:0;font-size:1.03rem}
+.album-meta{font-size:.82rem;color:var(--ink-2)}
+.album-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.55rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f7fc}
+.mini-btn.liked{background:#fdeee5;border-color:var(--accent);color:#a35d16}
+.mini-btn.saved{background:#e8f1fb;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:active{transform:scale(.96)}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.7rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.66rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);
+}
+.timeline .t-year{font-weight:800;color:var(--brand);font-size:.95rem;letter-spacing:.03em}
+.timeline .t-title{font-weight:700;margin:.15rem 0 .2rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* facts */
+.fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.fact{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:1.05rem 1.15rem}
+.fact h3{font-size:1rem;color:var(--brand)}
+.fact p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+blockquote{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+}
+blockquote p{margin:0 0 .7rem;font-size:.96rem;color:var(--ink)}
+blockquote footer{font-size:.83rem;color:var(--ink-2);font-weight:600}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f7fc}
+.faq-q .ico{flex:0 0 auto;color:var(--brand-2);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* footer */
+.site-footer{background:#16293f;color:#c8d6e5;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.9rem;color:#a9bdce;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c8d6e5;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa5ba;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#16293f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 3rem}
+  .hero-visual{max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem;border-bottom:1px solid #eef2f6}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-visual{grid-template-columns:1fr 1fr}
+  .album-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"李秋霞经典专辑",
+  "url":"https://example.com/liqiuxia-albums",
+  "description":"李秋霞经典专辑专题，回顾李秋霞历年代表专辑与经典歌曲。",
+  "inLanguage":"zh-CN",
+  "about":{"@type":"MusicGroup","name":"李秋霞","genre":["经典流行","怀旧金曲","国语流行"]},
+  "publisher":{"@type":"Organization","name":"李秋霞经典专辑资料站"},
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="李秋霞经典专辑 首页"><span class="logo-dot" aria-hidden="true"></span>李秋霞经典专辑</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#overview">专题概览</a></li>
+        <li><a href="#albums">经典专辑</a></li>
+        <li><a href="#timeline">作品年表</a></li>
+        <li><a href="#style">声音风格</a></li>
+        <li><a href="#voices">歌迷回响</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="tag-row">
+          <span class="tag">经典专辑回顾</span>
+          <span class="tag">国语怀旧金曲</span>
+          <span class="tag">声音档案</span>
+        </div>
+        <h1 id="heroTitle">李秋霞经典专辑：<em>一套值得反复聆听的声音档案</em></h1>
+        <p>从出道时期的青涩录音到成熟期的舞台现场，李秋霞经典专辑记录了一个歌手最真实的声音轨迹。本专题按专辑年份与风格脉络整理她的代表作品，梳理每张唱片的曲目气质、制作亮点与歌迷记忆，帮助新听众找到入门入口，也方便老歌迷重新翻检那些被反复播放的磁带与光盘。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#albums">浏览专辑专柜</a>
+          <a class="btn btn-ghost" href="#timeline">查看作品年表</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="李秋霞经典专辑封面展示">
+        <div class="tall">
+          <a href="#albums"><img src="https://picsum.photos/seed/qiuxia-cover-a/600/1000" alt="李秋霞经典专辑封面主视觉，深蓝主调的唱片包装设计" loading="eager" width="600" height="1000"></a>
+        </div>
+        <a href="#albums"><img src="https://picsum.photos/seed/qiuxia-cover-b/500/660" alt="李秋霞早期经典专辑封面，暖色棚拍人像" loading="lazy" width="500" height="660"></a>
+        <a href="#albums"><img src="https://picsum.photos/seed/qiuxia-cover-c/500/660" alt="李秋霞现场录音专辑封面，舞台灯光场景" loading="lazy" width="500" height="660"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="bg-white" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="overviewTitle">为什么李秋霞经典专辑一直被反复重听</h2>
+        <p class="lead">她的演唱不靠技巧堆叠取胜，而是在咬字、气口与情绪推进之间找到恰到好处的分寸。这种分寸感，让李秋霞经典专辑在不同年代都有新的听众。</p>
+      </div>
+
+      <p class="paragraph-block">李秋霞的音乐道路横跨了唱片工业的几个重要阶段：卡带时期的现场质感、CD 时期的精细混音、以及流媒体时代的重新母带处理。三套载体听同一批作品，会有不同的细节浮现。很多歌迷最初记住的，是她那首传唱度极高的抒情主打；真正把他们留在唱片堆里的，往往是专辑B面那些不被当作单曲发行的小歌。李秋霞经典专辑的魅力，正在于这种“主打歌负责被听见，非主打歌负责被记住”的分工。</p>
+      <p class="paragraph-block" style="margin-top:1rem">从演唱技术看，她的中低音区厚实而稳定，高音处理偏克制，喜欢用收束而不是爆发来结束乐句。这种处理方式在慢板叙事歌里优势非常明显：歌词的最后一两个字往往被轻轻放下，留给伴奏尾音一点呼吸的空间。本专题在整理李秋霞经典专辑时，会特别标注每张唱片的录音年代与母带版本，方便听众按自己的听觉偏好选择。</p>
+
+      <div class="intro-grid" style="margin-top:2rem">
+        <div class="stat-card">
+          <div class="stat-num">12</div>
+          <div class="stat-label">李秋霞经典专辑重点收录数量</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">140+</div>
+          <div class="stat-label">历年专辑中整理出的代表曲目</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">4</div>
+          <div class="stat-label">主要录音嗓音阶段划分</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">30 年</div>
+          <div class="stat-label">李秋霞经典专辑跨越的发行时间跨度</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="albums" aria-labelledby="albumsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Albums</span>
+        <h2 id="albumsTitle">李秋霞经典专辑精选专柜</h2>
+        <p class="lead">按年代与风格标签筛选，点开每张卡片可以查看曲目气质导读。喜欢某张专辑可点亮收藏，或为它留下一份喜爱。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="专辑标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="eighties" aria-pressed="false">八十年代</button>
+          <button class="chip" data-filter="nineties" aria-pressed="false">九十年代</button>
+          <button class="chip" data-filter="live" aria-pressed="false">现场录音</button>
+          <button class="chip" data-filter="ballad" aria-pressed="false">抒情慢歌</button>
+        </div>
+        <div class="search-box">
+          <label for="albumSearch" class="sr-only">搜索李秋霞经典专辑</label>
+          <input id="albumSearch" type="search" placeholder="搜索专辑名或曲目关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 8 张重点专辑。</p>
+
+      <div class="album-grid" id="albumGrid">
+
+        <article class="album-card" data-tags="eighties ballad" data-title="月港夜话 微光书信">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-01/640/480" alt="李秋霞经典专辑《月港夜话》封面，夜色港口与暖黄灯光" loading="lazy" width="640" height="480">
+            <span class="album-year">1987</span>
+          </div>
+          <div class="album-body">
+            <h3>《月港夜话》</h3>
+            <div class="album-meta">抒情 · 卡带时期代表作</div>
+            <p>整张以夜航与书信为线索，编曲偏向弦乐铺底加木吉他点缀。同名主打是李秋霞经典专辑中传唱度最高的一首，副歌处理干净利落。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="eighties ballad" data-title="青石巷 慢板">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-02/640/480" alt="李秋霞经典专辑《青石巷慢板》封面，老城石板路" loading="lazy" width="640" height="480">
+            <span class="album-year">1989</span>
+          </div>
+          <div class="album-body">
+            <h3>《青石巷慢板》</h3>
+            <div class="album-meta">民谣色彩 · 中低音区展示</div>
+            <p>民乐配器与流行节奏的一次融合尝试。李秋霞在这张唱片里刻意压低了演唱音区，让故事感先于技巧抵达听众。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="nineties ballad" data-title="雨季唱片店 慢歌">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-03/640/480" alt="李秋霞经典专辑《雨季唱片店》封面，雨中街角唱片行" loading="lazy" width="640" height="480">
+            <span class="album-year">1992</span>
+          </div>
+          <div class="album-body">
+            <h3>《雨季唱片店》</h3>
+            <div class="album-meta">都市情感 · CD 时期转型</div>
+            <p>进入数码录音阶段后，人声与伴奏的层次更清晰。整张专辑围绕雨天与旧唱片展开，适合安静时段完整听完。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">152</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="nineties live" data-title="灯火现场 演唱会">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-04/640/480" alt="李秋霞现场录音专辑《灯火现场》封面，舞台灯光与观众席" loading="lazy" width="640" height="480">
+            <span class="album-year">1994</span>
+          </div>
+          <div class="album-body">
+            <h3>《灯火现场》</h3>
+            <div class="album-meta">现场录音 · 观众互动质感</div>
+            <p>录音保留了现场观众的合唱段落，气口与即兴改编清晰可辨。这张是理解李秋霞舞台分寸的关键素材。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">173</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="nineties ballad" data-title="旧车票 慢歌">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-05/640/480" alt="李秋霞经典专辑《旧车票》封面，老式车票与行囊" loading="lazy" width="640" height="480">
+            <span class="album-year">1996</span>
+          </div>
+          <div class="album-body">
+            <h3>《旧车票》</h3>
+            <div class="album-meta">抒情 · 旅途主题</div>
+            <p>十首歌围绕迁徙与告别展开，节奏偏慢但层次丰富。制作上刻意减少合成器，保留更多钢琴与人声的原始空间。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">88</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="nineties live" data-title="回声场馆 现场">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-06/640/480" alt="李秋霞《回声场馆》现场专辑封面，室内场馆的声学空间" loading="lazy" width="640" height="480">
+            <span class="album-year">1999</span>
+          </div>
+          <div class="album-body">
+            <h3>《回声场馆》</h3>
+            <div class="album-meta">现场录音 · 小型场馆</div>
+            <p>相较大型演唱会，小型场馆的呼吸声与返场段落更贴近听众。这张专辑收录了数首此前只在现场演唱的曲目。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">119</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="nineties ballad" data-title="白茶时光 慢歌">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-07/640/480" alt="李秋霞经典专辑《白茶时光》封面，清晨茶席与窗光" loading="lazy" width="640" height="480">
+            <span class="album-year">2004</span>
+          </div>
+          <div class="album-body">
+            <h3>《白茶时光》</h3>
+            <div class="album-meta">抒情 · 成熟期嗓音</div>
+            <p>嗓音较九十年代更显松弛，咬字依旧清晰。整张专辑的气息控制被视为她演唱后期阶段的代表样本。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">134</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="album-card" data-tags="live ballad" data-title="重逢重制 精选">
+          <div class="album-thumb">
+            <img src="https://picsum.photos/seed/qiuxia-08/640/480" alt="李秋霞精选重制专辑《重逢重制》封面，磁带与光盘并置" loading="lazy" width="640" height="480">
+            <span class="album-year">2016</span>
+          </div>
+          <div class="album-body">
+            <h3>《重逢重制》</h3>
+            <div class="album-meta">精选重制 · 跨年代合辑</div>
+            <p>将八十至九十年代的核心作品重新做母带处理，两版对照听能明显感受到动态范围的改善。适合作为入门李秋霞经典专辑的第一张。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">201</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的专辑，请换一个关键词，或点击“全部”查看完整专柜。</p>
+    </div>
+  </section>
+
+  <section id="timeline" class="bg-white" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">从卡带到流媒体：作品脉络一览</h2>
+        <p class="lead">把李秋霞经典专辑放回它们诞生的时间坐标里，会更容易理解每一次风格选择背后的考虑。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="t-year">1985</div>
+          <div class="t-title">首张录音室作品面世</div>
+          <p>以清新民谣为底色的试水温之作，曲目简短、编制朴素，但已经能在几首慢歌里听出稳健的中低音根基。</p>
+        </li>
+        <li>
+          <div class="t-year">1987</div>
+          <div class="t-title">《月港夜话》确立个人标识</div>
+          <p>弦乐与木吉他的组合方式成为此后多张唱片沿用下来的配方，主打歌进入电台循环，也让“李秋霞”这个名字第一次被广泛讨论。</p>
+        </li>
+        <li>
+          <div class="t-year">1992</div>
+          <div class="t-title">数码录音时期的录音标准调整</div>
+          <p>制作团队有意识地放大人声细节，削弱早期磁带带来的压缩感，让抒情曲的呼吸声更清楚。</p>
+        </li>
+        <li>
+          <div class="t-year">1994 — 1999</div>
+          <div class="t-title">两张现场专辑补齐舞台档案</div>
+          <p>大型场馆与小剧场两种空间各留下一张现场唱片，观众合唱与返场段落成为歌迷反复比对的素材。</p>
+        </li>
+        <li>
+          <div class="t-year">2004</div>
+          <div class="t-title">成熟期的松弛与克制</div>
+          <p>《白茶时光》被视为她后期阶段的重要样本，音色更柔，编曲更简，主题回到日常生活的细部。</p>
+        </li>
+        <li>
+          <div class="t-year">2016</div>
+          <div class="t-title">跨年代精选重新发行</div>
+          <p>母带重制让老录音在移动设备上也有了更好的动态表现，也让新听众有了接触李秋霞经典专辑的便捷入口。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="style" class="bg-tint" aria-labelledby="styleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Sound</span>
+        <h2 id="styleTitle">李秋霞经典专辑里的声音风格拆解</h2>
+        <p class="lead">从音区选择、咬字习惯到和声编配，几个容易被忽略的细节，决定了这些唱片耐听的程度。</p>
+      </div>
+      <div class="fact-grid">
+        <div class="fact">
+          <h3>中低音区是主战场</h3>
+          <p>多数慢歌的旋律写法都刻意避开刺耳的高频段落，把情绪重心压在中声部。听众会觉得声音贴着耳边说话，而不是从远处唱过来。</p>
+        </div>
+        <div class="fact">
+          <h3>咬字清晰优先于气流修饰</h3>
+          <p>歌词中的辅音几乎不做弱化处理，这让她在录音条件一般的卡带时期依然具备很强的可听性。清晰咬字也降低了歌词理解的成本。</p>
+        </div>
+        <div class="fact">
+          <h3>编曲留白多于堆叠</h3>
+          <p>弦乐、钢琴与木吉他分工明确，很少同时满编演奏。多出的空拍被留给尾音与混响，这种处理在耳机里尤其明显。</p>
+        </div>
+        <div class="fact">
+          <h3>现场版本往往比录音室更慢</h3>
+          <p>对照两张现场专辑可以听出，她的舞台习惯是放慢速度、拉长气口。同一首慢歌的现场版常常比原版多出十几秒的情绪铺垫。</p>
+        </div>
+        <div class="fact">
+          <h3>母带版本对听感影响明显</h3>
+          <p>八十年代的磁带转录版本偏暖，重制版本偏透。两种取向各有拥趸，建议按自己常听的设备类型选择对应版本。</p>
+        </div>
+        <div class="fact">
+          <h3>歌词题材贴近日常经验</h3>
+          <p>信件、雨夜、车票、茶与窗光反复出现在不同专辑里。题材稳定带来一种贯穿多年的统一质感，也让李秋霞经典专辑适合连续播放。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="bg-white" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Echoes</span>
+        <h2 id="voicesTitle">歌迷记忆中的李秋霞经典专辑</h2>
+        <p class="lead">同一张唱片在不同人生阶段被播放，留下的印象往往并不相同。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote>
+          <p>“第一次听到《月港夜话》是从旧书摊上淘来的磁带。音质谈不上好，可副歌那句被轻轻压下去的词，我记了二十多年。”</p>
+          <footer>—— 老磁带收藏者</footer>
+        </blockquote>
+        <blockquote>
+          <p>“《灯火现场》里观众合唱的那一段最打动人。录音没有把噪声修干净，那种粗糙反而更真实。”</p>
+          <footer>—— 现场录音爱好者</footer>
+        </blockquote>
+        <blockquote>
+          <p>“把《旧车票》和《白茶时光》连着听，能明显感到她的唱法在变松弛。前一帧还是赶路的人，后一帧已经坐下来了。”</p>
+          <footer>—— 常年通勤收听者</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-tint" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于李秋霞经典专辑的常见问答</h2>
+        <p class="lead">点击问题展开答案，内容涵盖入门顺序、版本选择与收听方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次听李秋霞经典专辑，应该从哪一张开始？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从《月港夜话》入手，它最能体现她中低音区与抒情编配的基本样貌。如果想一次覆盖多个年代，可以直接听《重逢重制》，再按喜欢的曲目回溯到原始专辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">现场专辑和录音室专辑听感差别大吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>差别主要在两处：速度与呼吸。现场版本通常放慢半拍左右，气口更长，观众声浪也参与进编曲。喜欢克制细腻表达的听众，可以先从录音室版本听起。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老版本磁带和重制版的母带有什么不同？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>磁带版本频响偏窄，中频突出，听感温暖；重制版动态范围更大，高频更通透，在手机与耳机上的细节更清楚。两者可以当作同一作品的不同呈现方式对照聆听。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么很多好听的歌都不是主打曲？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主打曲需要兼顾电台播放与传唱度，往往旋律更直接；非主打曲则承担了专辑的整体叙事功能，题材与编曲空间更大。李秋霞经典专辑里最具个人气质的作品，多半藏在靠后的曲目位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">想完整收集这些专辑，有哪些实用建议？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确定自己偏好的载体，再按年代顺序补齐。八十年代唱片注意磁带保存条件，九十年代的 CD 留意盘面划痕，重制合集则适合作为对照样本常备一套。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>李秋霞经典专辑</h3>
+        <p>一个专注整理与记录李秋霞经典专辑的声音档案页面，按年代与风格梳理她的代表唱片，让每一首被反复播放的慢歌都有迹可循。</p>
+      </div>
+      <div>
+        <h3>快速跳转</h3>
+        <ul>
+          <li><a href="#overview">专题概览</a></li>
+          <li><a href="#albums">经典专辑专柜</a></li>
+          <li><a href="#timeline">作品年表</a></li>
+          <li><a href="#style">声音风格</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>收听提示</h3>
+        <ul>
+          <li><a href="#albums">入门专辑推荐</a></li>
+          <li><a href="#albums">现场录音对照</a></li>
+          <li><a href="#albums">母带版本说明</a></li>
+          <li><a href="#voices">歌迷记忆征集</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 李秋霞经典专辑专题页 · 内容仅供聆听参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 专辑筛选 + 搜索 */
+  var grid = document.getElementById('albumGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.album-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('albumSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchKw = kw === '' || text.indexOf(kw) > -1;
+      var visible = matchTag && matchKw;
+      card.classList.toggle('is-hidden', !visible);
+      if(visible) shown++;
+    });
+    resultNote.textContent = shown === cards.length
+      ? '当前显示全部 ' + cards.length + ' 张重点专辑。'
+      : '当前筛选出 ' + shown + ' 张专辑。';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+    }
+    if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已将其加入你的收藏清单' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
